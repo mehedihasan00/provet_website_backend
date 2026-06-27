@@ -1,0 +1,3 @@
+-- 25-4-2026
+ALTER TABLE `services` CHANGE `image` `file` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL;
+ALTER TABLE `services` ADD `height` DECIMAL NULL DEFAULT NULL AFTER `file`, ADD `width` DECIMAL NULL DEFAULT NULL AFTER `height`;
